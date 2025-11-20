@@ -7,7 +7,7 @@ import WalletCard from '@/components/WalletCard';
 import styles from './page.module.css';
 
 export default function Home() {
-    const { wallets, transactions, deleteWallet, currency } = useFinance();
+    const { wallets, transactions, deleteWallet, formatMoney } = useFinance();
 
     // Calculate Totals
     const totalBalance = wallets.reduce((sum, w) => sum + parseFloat(w.balance), 0);
@@ -38,7 +38,7 @@ export default function Home() {
             <div className={styles.balanceCard}>
                 <div className={styles.balanceLabel}>Total Balance</div>
                 <div className={styles.balanceAmount}>
-                    {new Intl.NumberFormat('en-US', { style: 'currency', currency: currency }).format(totalBalance)}
+                    {formatMoney(totalBalance)}
                 </div>
             </div>
 
@@ -66,13 +66,13 @@ export default function Home() {
                 <div className={styles.statCard}>
                     <div className={styles.statLabel}>Income</div>
                     <div className={`${styles.statAmount} ${styles.income} `}>
-                        +{new Intl.NumberFormat('en-US', { style: 'currency', currency: currency }).format(monthlyStats.income)}
+                        +{formatMoney(monthlyStats.income)}
                     </div>
                 </div>
                 <div className={styles.statCard}>
                     <div className={styles.statLabel}>Expense</div>
                     <div className={`${styles.statAmount} ${styles.expense} `}>
-                        -{new Intl.NumberFormat('en-US', { style: 'currency', currency: currency }).format(monthlyStats.expense)}
+                        -{formatMoney(monthlyStats.expense)}
                     </div>
                 </div>
             </div>

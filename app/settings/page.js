@@ -14,7 +14,7 @@ const CURRENCIES = [
 ];
 
 export default function Settings() {
-    const { categories, addCategory, deleteCategory, currency, updateCurrency, reimbursementCategories, addReimbursementCategory, deleteReimbursementCategory } = useFinance();
+    const { categories, addCategory, deleteCategory, currency, updateCurrency, reimbursementCategories, addReimbursementCategory, deleteReimbursementCategory, showDecimals, toggleShowDecimals } = useFinance();
     const [newIncomeCategory, setNewIncomeCategory] = useState('');
     const [newExpenseCategory, setNewExpenseCategory] = useState('');
     const [newReimburseCategory, setNewReimburseCategory] = useState('');
@@ -59,6 +59,19 @@ export default function Settings() {
                             <span className={styles.currencyCode}>{c.code}</span>
                         </button>
                     ))}
+                </div>
+            </div>
+
+            <div className={styles.section}>
+                <h2>Display Preferences</h2>
+                <div className={styles.preferenceItem}>
+                    <span>Show Decimals (e.g. .00)</span>
+                    <button
+                        onClick={toggleShowDecimals}
+                        className={`${styles.toggleBtn} ${showDecimals ? styles.active : ''}`}
+                    >
+                        <div className={styles.toggleHandle} />
+                    </button>
                 </div>
             </div>
 

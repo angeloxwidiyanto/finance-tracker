@@ -4,7 +4,7 @@ import { useFinance } from '@/lib/financeContext';
 import styles from './TransactionList.module.css';
 
 export default function TransactionList({ transactions }) {
-    const { currency, wallets, creditCards } = useFinance();
+    const { wallets, creditCards, formatMoney } = useFinance();
 
     if (transactions.length === 0) {
         return <div className={styles.empty}>No transactions yet.</div>;
@@ -38,7 +38,7 @@ export default function TransactionList({ transactions }) {
                                 <span className={styles.category}>{t.category || 'Uncategorized'}</span>
                                 <span className={`${styles.amount} ${t.type === 'income' ? styles.income : styles.expense}`}>
                                     {t.type === 'income' ? '+' : '-'}
-                                    {new Intl.NumberFormat('en-US', { style: 'currency', currency: currency }).format(t.amount)}
+                                    {formatMoney(t.amount)}
                                 </span>
                             </div>
                             <div className={styles.bottom}>

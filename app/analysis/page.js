@@ -5,7 +5,7 @@ import { useFinance } from '../../lib/financeContext';
 import styles from './page.module.css';
 
 export default function AnalysisPage() {
-    const { transactions, currency } = useFinance();
+    const { transactions, formatMoney } = useFinance();
     const [simulator, setSimulator] = useState({
         monthlySaving: 500,
         interestRate: 7,
@@ -71,7 +71,7 @@ export default function AnalysisPage() {
                                 />
                             </div>
                             <div className={styles.breakdownAmount}>
-                                {new Intl.NumberFormat('en-US', { style: 'currency', currency: currency }).format(item.amount)}
+                                {formatMoney(item.amount)}
                             </div>
                         </div>
                     ))}
@@ -113,14 +113,14 @@ export default function AnalysisPage() {
                             key={point.year}
                             className={styles.bar}
                             style={{ height: `${(point.amount / maxSimulationAmount) * 100}%` }}
-                            title={`Year ${point.year}: ${new Intl.NumberFormat('en-US', { style: 'currency', currency: currency }).format(point.amount)}`}
+                            title={`Year ${point.year}: ${formatMoney(point.amount)}`}
                         >
                             <span className={styles.barLabel}>{point.year}y</span>
                         </div>
                     ))}
                 </div>
                 <div className={styles.projectionResult}>
-                    Projected Wealth: <span>{new Intl.NumberFormat('en-US', { style: 'currency', currency: currency }).format(maxSimulationAmount)}</span>
+                    Projected Wealth: <span>{formatMoney(maxSimulationAmount)}</span>
                 </div>
             </section>
         </main>

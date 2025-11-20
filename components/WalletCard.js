@@ -5,7 +5,7 @@ import { ChipIcon } from './Icons';
 import styles from './WalletCard.module.css';
 
 export default function WalletCard({ wallet, onDelete }) {
-    const { currency } = useFinance();
+    const { formatMoney } = useFinance();
 
     return (
         <div className={styles.card} data-type={wallet.type}>
@@ -17,7 +17,7 @@ export default function WalletCard({ wallet, onDelete }) {
                 </button>
             </div>
             <div className={styles.balance}>
-                {new Intl.NumberFormat('en-US', { style: 'currency', currency: currency }).format(wallet.balance)}
+                {formatMoney(wallet.balance)}
             </div>
             <div className={styles.bottom}>
                 <div className={styles.name}>{wallet.name}</div>
