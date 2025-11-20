@@ -1,0 +1,21 @@
+/*
+ * ATTENTION: An "eval-source-map" devtool has been used.
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file with attached SourceMaps in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+self["webpackHotUpdate_N_E"]("app/wallets/page",{
+
+/***/ "(app-pages-browser)/./app/wallets/page.module.css":
+/*!*************************************!*\
+  !*** ./app/wallets/page.module.css ***!
+  \*************************************/
+/***/ (function(module, __unused_webpack_exports, __webpack_require__) {
+
+eval(__webpack_require__.ts("// extracted by mini-css-extract-plugin\nmodule.exports = {\"header\":\"page_header__RB2Mk\",\"form\":\"page_form__VeiCL\",\"slideDown\":\"page_slideDown__zCzAx\",\"formGroup\":\"page_formGroup__EU6j3\",\"input\":\"page_input__tsekN\",\"select\":\"page_select__WJHXU\",\"grid\":\"page_grid__8YSka\",\"emptyState\":\"page_emptyState__jk_dr\",\"fadeIn\":\"page_fadeIn__hEreE\",\"walletIllustration\":\"page_walletIllustration__MvH5d\",\"cardStack\":\"page_cardStack__FNZ_W\",\"emptyTitle\":\"page_emptyTitle__PNMLo\",\"emptyDesc\":\"page_emptyDesc__to8gU\",\"addWalletBtn\":\"page_addWalletBtn__GdVPV\",\"addWalletCard\":\"page_addWalletCard___xIHQ\",\"plusIcon\":\"page_plusIcon__SGKil\"};\n    if(true) {\n      // 1763624303509\n      var cssReload = __webpack_require__(/*! ./node_modules/next/dist/compiled/mini-css-extract-plugin/hmr/hotModuleReplacement.js */ \"(app-pages-browser)/./node_modules/next/dist/compiled/mini-css-extract-plugin/hmr/hotModuleReplacement.js\")(module.id, {\"publicPath\":\"/_next/\",\"esModule\":false,\"locals\":true});\n      module.hot.dispose(cssReload);\n      \n    }\n  \nmodule.exports.__checksum = \"3227058300b9\"\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKGFwcC1wYWdlcy1icm93c2VyKS8uL2FwcC93YWxsZXRzL3BhZ2UubW9kdWxlLmNzcyIsIm1hcHBpbmdzIjoiQUFBQTtBQUNBLGtCQUFrQjtBQUNsQixPQUFPLElBQVU7QUFDakI7QUFDQSxzQkFBc0IsbUJBQU8sQ0FBQyx3TUFBNEksY0FBYyxzREFBc0Q7QUFDOU8sTUFBTSxVQUFVO0FBQ2hCO0FBQ0E7QUFDQTtBQUNBLHlCQUF5QiIsInNvdXJjZXMiOlsid2VicGFjazovL19OX0UvLi9hcHAvd2FsbGV0cy9wYWdlLm1vZHVsZS5jc3M/MzdmOSJdLCJzb3VyY2VzQ29udGVudCI6WyIvLyBleHRyYWN0ZWQgYnkgbWluaS1jc3MtZXh0cmFjdC1wbHVnaW5cbm1vZHVsZS5leHBvcnRzID0ge1wiaGVhZGVyXCI6XCJwYWdlX2hlYWRlcl9fUkIyTWtcIixcImZvcm1cIjpcInBhZ2VfZm9ybV9fVmVpQ0xcIixcInNsaWRlRG93blwiOlwicGFnZV9zbGlkZURvd25fX3pDekF4XCIsXCJmb3JtR3JvdXBcIjpcInBhZ2VfZm9ybUdyb3VwX19FVTZqM1wiLFwiaW5wdXRcIjpcInBhZ2VfaW5wdXRfX3RzZWtOXCIsXCJzZWxlY3RcIjpcInBhZ2Vfc2VsZWN0X19XSkhYVVwiLFwiZ3JpZFwiOlwicGFnZV9ncmlkX184WVNrYVwiLFwiZW1wdHlTdGF0ZVwiOlwicGFnZV9lbXB0eVN0YXRlX19qa19kclwiLFwiZmFkZUluXCI6XCJwYWdlX2ZhZGVJbl9faEVyZUVcIixcIndhbGxldElsbHVzdHJhdGlvblwiOlwicGFnZV93YWxsZXRJbGx1c3RyYXRpb25fX012SDVkXCIsXCJjYXJkU3RhY2tcIjpcInBhZ2VfY2FyZFN0YWNrX19GTlpfV1wiLFwiZW1wdHlUaXRsZVwiOlwicGFnZV9lbXB0eVRpdGxlX19QTk1Mb1wiLFwiZW1wdHlEZXNjXCI6XCJwYWdlX2VtcHR5RGVzY19fdG84Z1VcIixcImFkZFdhbGxldEJ0blwiOlwicGFnZV9hZGRXYWxsZXRCdG5fX0dkVlBWXCIsXCJhZGRXYWxsZXRDYXJkXCI6XCJwYWdlX2FkZFdhbGxldENhcmRfX194SUhRXCIsXCJwbHVzSWNvblwiOlwicGFnZV9wbHVzSWNvbl9fU0dLaWxcIn07XG4gICAgaWYobW9kdWxlLmhvdCkge1xuICAgICAgLy8gMTc2MzYyNDMwMzUwOVxuICAgICAgdmFyIGNzc1JlbG9hZCA9IHJlcXVpcmUoXCIvVXNlcnMvYW5nZWxvd2lkaXlhbnRvL0RvY3VtZW50cy9Db2Rlcy9maW5hbmNlLXRyYWNrZXIvbm9kZV9tb2R1bGVzL25leHQvZGlzdC9jb21waWxlZC9taW5pLWNzcy1leHRyYWN0LXBsdWdpbi9obXIvaG90TW9kdWxlUmVwbGFjZW1lbnQuanNcIikobW9kdWxlLmlkLCB7XCJwdWJsaWNQYXRoXCI6XCIvX25leHQvXCIsXCJlc01vZHVsZVwiOmZhbHNlLFwibG9jYWxzXCI6dHJ1ZX0pO1xuICAgICAgbW9kdWxlLmhvdC5kaXNwb3NlKGNzc1JlbG9hZCk7XG4gICAgICBcbiAgICB9XG4gIFxubW9kdWxlLmV4cG9ydHMuX19jaGVja3N1bSA9IFwiMzIyNzA1ODMwMGI5XCJcbiJdLCJuYW1lcyI6W10sInNvdXJjZVJvb3QiOiIifQ==\n//# sourceURL=webpack-internal:///(app-pages-browser)/./app/wallets/page.module.css\n"));
+
+/***/ })
+
+});

@@ -1,0 +1,126 @@
+.header {
+    margin-bottom: var(--spacing-lg);
+}
+
+.section {
+    margin-bottom: 2rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+.section h2 {
+    font-size: 1.2rem;
+    margin-bottom: var(--spacing-md);
+    color: var(--foreground);
+}
+
+.breakdownList {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+}
+
+.breakdownItem {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.breakdownHeader {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.progressBar {
+    height: 8px;
+    background: var(--border);
+    border-radius: var(--radius-full);
+    overflow: hidden;
+}
+
+.progressFill {
+    height: 100%;
+    background: var(--primary);
+    border-radius: var(--radius-full);
+}
+
+.breakdownAmount {
+    font-size: 0.8rem;
+    color: #666;
+    text-align: right;
+}
+
+.simulatorControls {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+}
+
+.controlGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.controlGroup label {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.controlGroup input {
+    padding: 8px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    background: var(--background);
+    color: var(--foreground);
+}
+
+.chartContainer {
+    display: flex;
+    align-items: flex-end;
+    gap: 4px;
+    height: 200px;
+    padding-top: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.bar {
+    flex: 1;
+    background: var(--primary);
+    border-radius: 4px 4px 0 0;
+    position: relative;
+    min-height: 4px;
+    transition: height 0.3s ease;
+}
+
+.bar:hover {
+    background: var(--primary-dark);
+}
+
+.barLabel {
+    position: absolute;
+    bottom: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.7rem;
+    color: #666;
+}
+
+.projectionResult {
+    margin-top: 2rem;
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--foreground);
+}
+
+.projectionResult span {
+    font-weight: 700;
+    color: var(--success);
+    font-size: 1.5rem;
+    display: block;
+}

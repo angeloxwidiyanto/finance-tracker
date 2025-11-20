@@ -1,0 +1,21 @@
+/*
+ * ATTENTION: An "eval-source-map" devtool has been used.
+ * This devtool is neither made for production nor for readable output files.
+ * It uses "eval()" calls to create a separate source file with attached SourceMaps in the browser devtools.
+ * If you are trying to read the output file, select a different devtool (https://webpack.js.org/configuration/devtool/)
+ * or disable the default devtool with "devtool: false".
+ * If you are looking for production-ready output files, see mode: "production" (https://webpack.js.org/configuration/mode/).
+ */
+self["webpackHotUpdate_N_E"]("app/page",{
+
+/***/ "(app-pages-browser)/./app/page.module.css":
+/*!*****************************!*\
+  !*** ./app/page.module.css ***!
+  \*****************************/
+/***/ (function(module, __unused_webpack_exports, __webpack_require__) {
+
+eval(__webpack_require__.ts("// extracted by mini-css-extract-plugin\nmodule.exports = {\"header\":\"page_header__oRW75\",\"headerTop\":\"page_headerTop__bHOda\",\"balanceCard\":\"page_balanceCard__4Z3pR\",\"balanceLabel\":\"page_balanceLabel__P0RHA\",\"balanceAmount\":\"page_balanceAmount__J8rDX\",\"statsGrid\":\"page_statsGrid__kXg9L\",\"statCard\":\"page_statCard__WFWBf\",\"statLabel\":\"page_statLabel__2jNx3\",\"statAmount\":\"page_statAmount__0hsOQ\",\"income\":\"page_income__AFwJ_\",\"expense\":\"page_expense__N97h0\",\"sectionHeader\":\"page_sectionHeader___raMx\",\"seeAll\":\"page_seeAll__IlrFF\",\"walletScroll\":\"page_walletScroll__Y05jb\",\"addWalletCard\":\"page_addWalletCard__O6y6S\",\"addIcon\":\"page_addIcon__PMyLI\",\"formWrapper\":\"page_formWrapper__mi9Oo\",\"slideDown\":\"page_slideDown__UyuDV\"};\n    if(true) {\n      // 1763624640328\n      var cssReload = __webpack_require__(/*! ./node_modules/next/dist/compiled/mini-css-extract-plugin/hmr/hotModuleReplacement.js */ \"(app-pages-browser)/./node_modules/next/dist/compiled/mini-css-extract-plugin/hmr/hotModuleReplacement.js\")(module.id, {\"publicPath\":\"/_next/\",\"esModule\":false,\"locals\":true});\n      module.hot.dispose(cssReload);\n      \n    }\n  \nmodule.exports.__checksum = \"e30c88f22df5\"\n//# sourceURL=[module]\n//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJmaWxlIjoiKGFwcC1wYWdlcy1icm93c2VyKS8uL2FwcC9wYWdlLm1vZHVsZS5jc3MiLCJtYXBwaW5ncyI6IkFBQUE7QUFDQSxrQkFBa0I7QUFDbEIsT0FBTyxJQUFVO0FBQ2pCO0FBQ0Esc0JBQXNCLG1CQUFPLENBQUMsd01BQTRJLGNBQWMsc0RBQXNEO0FBQzlPLE1BQU0sVUFBVTtBQUNoQjtBQUNBO0FBQ0E7QUFDQSx5QkFBeUIiLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly9fTl9FLy4vYXBwL3BhZ2UubW9kdWxlLmNzcz8yZGIwIl0sInNvdXJjZXNDb250ZW50IjpbIi8vIGV4dHJhY3RlZCBieSBtaW5pLWNzcy1leHRyYWN0LXBsdWdpblxubW9kdWxlLmV4cG9ydHMgPSB7XCJoZWFkZXJcIjpcInBhZ2VfaGVhZGVyX19vUlc3NVwiLFwiaGVhZGVyVG9wXCI6XCJwYWdlX2hlYWRlclRvcF9fYkhPZGFcIixcImJhbGFuY2VDYXJkXCI6XCJwYWdlX2JhbGFuY2VDYXJkX180WjNwUlwiLFwiYmFsYW5jZUxhYmVsXCI6XCJwYWdlX2JhbGFuY2VMYWJlbF9fUDBSSEFcIixcImJhbGFuY2VBbW91bnRcIjpcInBhZ2VfYmFsYW5jZUFtb3VudF9fSjhyRFhcIixcInN0YXRzR3JpZFwiOlwicGFnZV9zdGF0c0dyaWRfX2tYZzlMXCIsXCJzdGF0Q2FyZFwiOlwicGFnZV9zdGF0Q2FyZF9fV0ZXQmZcIixcInN0YXRMYWJlbFwiOlwicGFnZV9zdGF0TGFiZWxfXzJqTngzXCIsXCJzdGF0QW1vdW50XCI6XCJwYWdlX3N0YXRBbW91bnRfXzBoc09RXCIsXCJpbmNvbWVcIjpcInBhZ2VfaW5jb21lX19BRndKX1wiLFwiZXhwZW5zZVwiOlwicGFnZV9leHBlbnNlX19OOTdoMFwiLFwic2VjdGlvbkhlYWRlclwiOlwicGFnZV9zZWN0aW9uSGVhZGVyX19fcmFNeFwiLFwic2VlQWxsXCI6XCJwYWdlX3NlZUFsbF9fSWxyRkZcIixcIndhbGxldFNjcm9sbFwiOlwicGFnZV93YWxsZXRTY3JvbGxfX1kwNWpiXCIsXCJhZGRXYWxsZXRDYXJkXCI6XCJwYWdlX2FkZFdhbGxldENhcmRfX082eTZTXCIsXCJhZGRJY29uXCI6XCJwYWdlX2FkZEljb25fX1BNeUxJXCIsXCJmb3JtV3JhcHBlclwiOlwicGFnZV9mb3JtV3JhcHBlcl9fbWk5T29cIixcInNsaWRlRG93blwiOlwicGFnZV9zbGlkZURvd25fX1V5dURWXCJ9O1xuICAgIGlmKG1vZHVsZS5ob3QpIHtcbiAgICAgIC8vIDE3NjM2MjQ2NDAzMjhcbiAgICAgIHZhciBjc3NSZWxvYWQgPSByZXF1aXJlKFwiL1VzZXJzL2FuZ2Vsb3dpZGl5YW50by9Eb2N1bWVudHMvQ29kZXMvZmluYW5jZS10cmFja2VyL25vZGVfbW9kdWxlcy9uZXh0L2Rpc3QvY29tcGlsZWQvbWluaS1jc3MtZXh0cmFjdC1wbHVnaW4vaG1yL2hvdE1vZHVsZVJlcGxhY2VtZW50LmpzXCIpKG1vZHVsZS5pZCwge1wicHVibGljUGF0aFwiOlwiL19uZXh0L1wiLFwiZXNNb2R1bGVcIjpmYWxzZSxcImxvY2Fsc1wiOnRydWV9KTtcbiAgICAgIG1vZHVsZS5ob3QuZGlzcG9zZShjc3NSZWxvYWQpO1xuICAgICAgXG4gICAgfVxuICBcbm1vZHVsZS5leHBvcnRzLl9fY2hlY2tzdW0gPSBcImUzMGM4OGYyMmRmNVwiXG4iXSwibmFtZXMiOltdLCJzb3VyY2VSb290IjoiIn0=\n//# sourceURL=webpack-internal:///(app-pages-browser)/./app/page.module.css\n"));
+
+/***/ })
+
+});

@@ -1,0 +1,351 @@
+/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/TransactionList.module.css ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************/
+.TransactionList_list__lUz1H {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.TransactionList_item__zr1lP {
+    display: flex;
+    align-items: center;
+    background: var(--card);
+    padding: var(--spacing-sm);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+}
+
+.TransactionList_icon__3d5FS {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: var(--spacing-md);
+    font-size: 1.25rem;
+}
+
+.TransactionList_icon__3d5FS[data-type="income"] {
+    background: rgba(34, 197, 94, 0.1);
+    color: var(--success);
+}
+
+.TransactionList_icon__3d5FS[data-type="expense"] {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger);
+}
+
+.TransactionList_details__L93IL {
+    flex: 1 1;
+}
+
+.TransactionList_top__Wevwe {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+.TransactionList_category__xoLlN {
+    font-weight: 600;
+}
+
+.TransactionList_amount__kDCsg {
+    font-weight: 700;
+}
+
+.TransactionList_income__k9kXT {
+    color: var(--success);
+}
+
+.TransactionList_expense__UYOup {
+    color: var(--danger);
+}
+
+.TransactionList_bottom__4Y9_j {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: #888;
+}
+
+.TransactionList_tags__Pf9S8 {
+    display: flex;
+    gap: 8px;
+    margin-top: 6px;
+    align-items: center;
+}
+
+.TransactionList_sourceTag__yDc_r {
+    display: inline-block;
+    font-size: 0.7rem;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ccc;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.TransactionList_badge__jgu_Z {
+    display: inline-block;
+    font-size: 0.65rem;
+    background: var(--warning);
+    color: #000;
+    padding: 2px 6px;
+    border-radius: var(--radius-full);
+}
+
+.TransactionList_empty__Bv1ES {
+    text-align: center;
+    padding: var(--spacing-xl);
+    color: #666;
+}
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/WalletCard.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.WalletCard_card__M1VL5 {
+    background: linear-gradient(135deg, #1e293b, #0f172a);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+    min-width: 280px;
+    /* For horizontal scroll */
+    height: 170px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.3);
+    flex-shrink: 0;
+}
+
+.WalletCard_card__M1VL5[data-type="Bank"] {
+    background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+}
+
+.WalletCard_card__M1VL5[data-type="Credit Card"] {
+    background: linear-gradient(135deg, #8b5cf6, #6d28d9);
+}
+
+.WalletCard_card__M1VL5[data-type="E-Wallet"] {
+    background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.WalletCard_bgPattern__u0JKI {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: radial-gradient(circle at 100% 0%, rgba(255, 255, 255, 0.1) 0%, transparent 50%);
+    pointer-events: none;
+}
+
+.WalletCard_top__b5Cl_ {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    z-index: 1;
+}
+
+.WalletCard_balance__bzhV8 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: white;
+    z-index: 1;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.WalletCard_bottom__VJ75t {
+    z-index: 1;
+}
+
+.WalletCard_name__IrPx_ {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9);
+    margin-bottom: 2px;
+}
+
+.WalletCard_type__9_J4u {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.6);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.WalletCard_deleteBtn__hxqWm {
+    background: rgba(0, 0, 0, 0.2);
+    border: none;
+    color: rgba(255, 255, 255, 0.6);
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.WalletCard_deleteBtn__hxqWm:hover {
+    background: rgba(239, 68, 68, 0.8);
+    color: white;
+}
+/*!***************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./app/page.module.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************/
+.page_header__oRW75 {
+    margin-bottom: var(--spacing-lg);
+}
+
+.page_headerTop__bHOda {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.page_header__oRW75 h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.page_balanceCard__4Z3pR {
+    background: linear-gradient(135deg, var(--primary), #2563eb);
+    color: white;
+    padding: var(--spacing-lg);
+    border-radius: var(--radius-lg);
+    margin-bottom: var(--spacing-md);
+    box-shadow: 0 10px 15px -3px rgba(59, 130, 246, 0.3);
+}
+
+.page_balanceLabel__P0RHA {
+    font-size: 0.875rem;
+    opacity: 0.9;
+    margin-bottom: var(--spacing-xs);
+}
+
+.page_balanceAmount__J8rDX {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+
+.page_statsGrid__kXg9L {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: var(--spacing-md);
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+}
+
+.page_statCard__WFWBf {
+    background: var(--card);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+}
+
+.page_statLabel__2jNx3 {
+    font-size: 0.875rem;
+    color: #888;
+    margin-bottom: var(--spacing-xs);
+}
+
+.page_statAmount__0hsOQ {
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.page_income__AFwJ_ {
+    color: var(--success);
+}
+
+.page_expense__N97h0 {
+    color: var(--danger);
+}
+
+.page_sectionHeader___raMx {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: var(--spacing-md);
+}
+
+.page_sectionHeader___raMx h2 {
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.page_seeAll__IlrFF {
+    font-size: 0.875rem;
+    color: var(--primary);
+}
+
+.page_walletScroll__Y05jb {
+    display: flex;
+    gap: var(--spacing-md);
+    overflow-x: auto;
+    padding-bottom: var(--spacing-md);
+    margin: 0 calc(var(--spacing-md) * -1);
+    padding-left: var(--spacing-md);
+    padding-right: var(--spacing-md);
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+}
+
+.page_walletScroll__Y05jb::-webkit-scrollbar {
+    display: none;
+}
+
+.page_addWalletCard__O6y6S {
+    min-width: 100px;
+    height: 170px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px dashed var(--border);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: #666;
+    transition: all 0.2s;
+    flex-shrink: 0;
+}
+
+.page_addWalletCard__O6y6S:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: #666;
+    color: var(--foreground);
+}
+
+.page_addIcon__PMyLI {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.25rem;
+}
+
+.page_formWrapper__mi9Oo {
+    margin-bottom: var(--spacing-lg);
+    animation: page_slideDown__UyuDV 0.3s ease-out;
+}
+
+@keyframes page_slideDown__UyuDV {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

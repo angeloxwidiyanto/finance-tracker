@@ -1,0 +1,116 @@
+/*!************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./app/settings/page.module.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************************/
+.page_header__vDuPv {
+    margin-bottom: var(--spacing-lg);
+}
+
+.page_header__vDuPv h1 {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.page_section__eLRvC {
+    background: var(--card);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--border);
+    margin-bottom: var(--spacing-md);
+}
+
+.page_section__eLRvC h2 {
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+    margin-bottom: var(--spacing-md);
+}
+
+/* Currency Grid */
+.page_currencyGrid__cprJD {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    grid-gap: var(--spacing-sm);
+    gap: var(--spacing-sm);
+}
+
+.page_currencyBtn__loIZJ {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: var(--foreground);
+}
+
+.page_currencyBtn__loIZJ:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #666;
+}
+
+.page_activeCurrency__Irfqd {
+    background: rgba(59, 130, 246, 0.15);
+    border-color: var(--primary);
+    color: var(--primary);
+    box-shadow: 0 0 0 1px var(--primary);
+}
+
+.page_currencySymbol__l7E3R {
+    font-size: 1.5rem;
+    font-weight: 600;
+}
+
+.page_currencyCode__xcoi8 {
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+/* Categories */
+.page_addWrapper__8xEgO {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+}
+
+.page_categoryList__h4ZWE {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}
+
+.page_categoryItem__XrEKo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    transition: background 0.2s;
+}
+
+.page_categoryItem__XrEKo:hover {
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.page_deleteBtn__1SxSN {
+    background: transparent;
+    border: none;
+    color: #666;
+    font-size: 1.25rem;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: var(--radius-sm);
+    line-height: 1;
+    transition: all 0.2s;
+}
+
+.page_deleteBtn__1SxSN:hover {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger);
+}

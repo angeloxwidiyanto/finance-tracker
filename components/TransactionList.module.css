@@ -1,0 +1,99 @@
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    background: var(--card);
+    padding: var(--spacing-sm);
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border);
+}
+
+.icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: var(--spacing-md);
+    font-size: 1.25rem;
+}
+
+.icon[data-type="income"] {
+    background: rgba(34, 197, 94, 0.1);
+    color: var(--success);
+}
+
+.icon[data-type="expense"] {
+    background: rgba(239, 68, 68, 0.1);
+    color: var(--danger);
+}
+
+.details {
+    flex: 1;
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+.category {
+    font-weight: 600;
+}
+
+.amount {
+    font-weight: 700;
+}
+
+.income {
+    color: var(--success);
+}
+
+.expense {
+    color: var(--danger);
+}
+
+.bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: #888;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    margin-top: 6px;
+    align-items: center;
+}
+
+.sourceTag {
+    display: inline-block;
+    font-size: 0.7rem;
+    background: rgba(255, 255, 255, 0.1);
+    color: #ccc;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+.badge {
+    display: inline-block;
+    font-size: 0.65rem;
+    background: var(--warning);
+    color: #000;
+    padding: 2px 6px;
+    border-radius: var(--radius-full);
+}
+
+.empty {
+    text-align: center;
+    padding: var(--spacing-xl);
+    color: #666;
+}

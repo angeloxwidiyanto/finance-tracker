@@ -1,0 +1,100 @@
+.nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(23, 23, 23, 0.9);
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-around;
+    padding: 12px var(--spacing-sm) 24px;
+    /* Extra padding for iPhone home indicator */
+    z-index: 100;
+    backdrop-filter: blur(20px);
+}
+
+.navItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    width: 60px;
+    color: #666;
+    transition: color 0.2s ease;
+}
+
+.navItem.active {
+    color: var(--primary);
+}
+
+.navItem.active .icon {
+    color: var(--primary);
+}
+
+.text {
+    font-size: 0.65rem;
+    font-weight: 500;
+}
+
+.active .text {
+    font-weight: 600;
+}
+
+.moreMenu {
+    position: absolute;
+    bottom: 80px;
+    right: var(--spacing-sm);
+    background: rgba(23, 23, 23, 0.95);
+    backdrop-filter: blur(20px);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 160px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    animation: slideUp 0.2s ease-out;
+    z-index: 101;
+}
+
+.menuItem {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 12px;
+    transition: background 0.2s ease;
+}
+
+.menuItem:active {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.menuItem span {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.menuOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 99;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

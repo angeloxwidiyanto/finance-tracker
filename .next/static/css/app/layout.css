@@ -1,0 +1,697 @@
+/*!*************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[12].use[3]!./app/globals.css ***!
+  \*************************************************************************************************************************************************************************************************************************************************************/
+:root {
+  /* Color Palette - Premium Dark Mode (Default) */
+  --background: #0a0a0a;
+  --foreground: #ededed;
+
+  --primary: #3b82f6;
+  --primary-foreground: #ffffff;
+
+  --card: #171717;
+  --card-foreground: #ededed;
+
+  --border: #262626;
+  --input: #262626;
+
+  --success: #22c55e;
+  --danger: #ef4444;
+  --warning: #f59e0b;
+
+  /* Spacing */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+
+  /* Radius */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-full: 9999px;
+}
+
+[data-theme='light'] {
+  --background: #ffffff;
+  --foreground: #0a0a0a;
+
+  --primary: #2563eb;
+  --primary-foreground: #ffffff;
+
+  --card: #f5f5f5;
+  --card-foreground: #0a0a0a;
+
+  --border: #e5e5e5;
+  --input: #e5e5e5;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Oxygen,
+    Ubuntu, Cantarell, Fira Sans, Droid Sans, Helvetica Neue, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Utility Classes */
+.container {
+  max-width: 600px;
+  /* Mobile-first constraint */
+  margin: 0 auto;
+  padding: var(--spacing-md);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border-radius: var(--radius-md);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  outline: none;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--primary-foreground);
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.card {
+  background: var(--card);
+  color: var(--card-foreground);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+/*!***********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/FloatingAddButton.module.css ***!
+  \***********************************************************************************************************************************************************************************************************************************************************************************/
+.FloatingAddButton_fab__M_7xA {
+    position: fixed;
+    bottom: 90px;
+    /* Above the navigation bar */
+    right: 20px;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: white;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.4);
+    cursor: pointer;
+    z-index: 90;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.FloatingAddButton_fab__M_7xA:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.5);
+}
+
+.FloatingAddButton_fab__M_7xA:active {
+    transform: scale(0.95);
+}
+
+.FloatingAddButton_fab__M_7xA svg {
+    width: 28px;
+    height: 28px;
+}
+/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/TransactionForm.module.css ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************/
+.TransactionForm_form__fGDKf {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 0.5rem;
+}
+
+/* Type Toggle - Pill Shape */
+.TransactionForm_typeToggle__nluww {
+    display: flex;
+    background: var(--input);
+    padding: 4px;
+    border-radius: 999px;
+    margin-bottom: 1rem;
+    border: 1px solid var(--border);
+}
+
+.TransactionForm_typeBtn__TYn0a {
+    flex: 1 1;
+    padding: 10px 0;
+    border: none;
+    background: transparent;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--foreground);
+    opacity: 0.6;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.TransactionForm_typeBtn__TYn0a:hover {
+    opacity: 1;
+}
+
+.TransactionForm_activeExpense__8D06L {
+    background: var(--danger);
+    color: white !important;
+    opacity: 1;
+    box-shadow: 0 2px 8px rgba(239, 68, 68, 0.4);
+}
+
+.TransactionForm_activeIncome__6sGau {
+    background: var(--success);
+    color: white !important;
+    opacity: 1;
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.4);
+}
+
+.TransactionForm_activeSaving__m827o {
+    background: var(--primary);
+    color: white !important;
+    opacity: 1;
+    box-shadow: 0 2px 8px rgba(59, 130, 246, 0.4);
+}
+
+/* Amount Input - Large and Centered */
+.TransactionForm_amountGroup__1rdaB {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.TransactionForm_amountLabel__d9_sz {
+    font-size: 0.9rem;
+    color: var(--foreground);
+    opacity: 0.7;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+.TransactionForm_amountInputWrapper__HsKLg {
+    position: relative;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.TransactionForm_currencyPrefix__HI5T5 {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--foreground);
+    margin-right: 4px;
+}
+
+.TransactionForm_amountInput__7VACa {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--foreground);
+    background: transparent;
+    border: none;
+    text-align: center;
+    width: 100%;
+    outline: none;
+    padding: 0;
+    /* Hide spin buttons */
+    -moz-appearance: textfield;
+    -webkit-appearance: textfield;
+            appearance: textfield;
+}
+
+.TransactionForm_amountInput__7VACa::-webkit-outer-spin-button,
+.TransactionForm_amountInput__7VACa::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.TransactionForm_amountInput__7VACa::placeholder {
+    color: var(--foreground);
+    opacity: 0.2;
+}
+
+/* Form Groups */
+.TransactionForm_formGroup__2WLiU {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.TransactionForm_formGroup__2WLiU label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--foreground);
+    opacity: 0.8;
+    margin-left: 4px;
+}
+
+.TransactionForm_input__AU0X1,
+.TransactionForm_select__RvGBd {
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    font-size: 1rem;
+    background: var(--input);
+    color: var(--foreground);
+    transition: all 0.2s ease;
+    width: 100%;
+}
+
+.TransactionForm_input__AU0X1::placeholder {
+    color: var(--foreground);
+    opacity: 0.4;
+}
+
+.TransactionForm_input__AU0X1:focus,
+.TransactionForm_select__RvGBd:focus {
+    outline: none;
+    background: var(--input);
+    border-color: var(--primary);
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.1);
+}
+
+/* Source Toggle */
+.TransactionForm_sourceToggle__6E39G {
+    display: flex;
+    background: var(--input);
+    padding: 4px;
+    border-radius: 12px;
+    gap: 4px;
+}
+
+.TransactionForm_sourceBtn__S5vga {
+    flex: 1 1;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--foreground);
+    opacity: 0.6;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.TransactionForm_activeSource__M8lvH {
+    background: var(--card);
+    color: var(--foreground);
+    opacity: 1;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    border: 1px solid var(--border);
+}
+
+/* Checkboxes */
+.TransactionForm_checkboxGroup__BvPt_ {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--input);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.TransactionForm_checkboxGroup__BvPt_:hover {
+    opacity: 0.9;
+}
+
+.TransactionForm_checkboxGroup__BvPt_ label,
+.TransactionForm_checkboxGroup__BvPt_ span {
+    font-size: 0.95rem;
+    color: var(--foreground);
+    cursor: pointer;
+    flex: 1 1;
+}
+
+/* Actions */
+.TransactionForm_actions__WHkCO {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 1rem;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.TransactionForm_cancelBtn__pujJ_ {
+    padding: 14px;
+    border: 1px solid var(--border);
+    background: transparent;
+    border-radius: 16px;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    color: var(--foreground);
+    transition: all 0.2s;
+}
+
+.TransactionForm_cancelBtn__pujJ_:hover {
+    background: var(--input);
+    border-color: var(--foreground);
+}
+
+/* Helper text */
+.TransactionForm_helperText__RzWX7 {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 4px;
+    margin-left: 4px;
+}
+/*!**************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/GlobalAddTransaction.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************************/
+.GlobalAddTransaction_overlay__0MP8X {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    -webkit-backdrop-filter: blur(4px);
+            backdrop-filter: blur(4px);
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--spacing-md);
+    animation: GlobalAddTransaction_fadeIn__RwaVs 0.2s ease-out;
+}
+
+.GlobalAddTransaction_modal__yY8u2 {
+    width: 100%;
+    max-width: 500px;
+    animation: GlobalAddTransaction_slideUp__vRbYs 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes GlobalAddTransaction_fadeIn__RwaVs {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes GlobalAddTransaction_slideUp__vRbYs {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+/*!****************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/Navigation.module.css ***!
+  \****************************************************************************************************************************************************************************************************************************************************************************/
+.Navigation_nav__NZulV {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: rgba(23, 23, 23, 0.9);
+    border-top: 1px solid var(--border);
+    display: flex;
+    justify-content: space-around;
+    padding: 12px var(--spacing-sm) 24px;
+    /* Extra padding for iPhone home indicator */
+    z-index: 100;
+    -webkit-backdrop-filter: blur(20px);
+            backdrop-filter: blur(20px);
+}
+
+.Navigation_navItem__yXCkf {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    width: 60px;
+    color: #666;
+    transition: color 0.2s ease;
+}
+
+.Navigation_navItem__yXCkf.Navigation_active__SA7aP {
+    color: var(--primary);
+}
+
+.Navigation_navItem__yXCkf.Navigation_active__SA7aP .Navigation_icon__UHXWw {
+    color: var(--primary);
+}
+
+.Navigation_text__xAyIs {
+    font-size: 0.65rem;
+    font-weight: 500;
+}
+
+.Navigation_active__SA7aP .Navigation_text__xAyIs {
+    font-weight: 600;
+}
+
+.Navigation_moreMenu__Ds4BP {
+    position: absolute;
+    bottom: 80px;
+    right: var(--spacing-sm);
+    background: rgba(23, 23, 23, 0.95);
+    -webkit-backdrop-filter: blur(20px);
+            backdrop-filter: blur(20px);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 160px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    animation: Navigation_slideUp__BDMTz 0.2s ease-out;
+    z-index: 101;
+}
+
+.Navigation_menuItem__kHepw {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    text-decoration: none;
+    color: #fff;
+    border-radius: 12px;
+    transition: background 0.2s ease;
+}
+
+.Navigation_menuItem__kHepw:active {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.Navigation_menuItem__kHepw span {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.Navigation_menuOverlay__ZYvS2 {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 99;
+}
+
+@keyframes Navigation_slideUp__BDMTz {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/ProfileDropdown.module.css ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************/
+.ProfileDropdown_container___6aUx {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    z-index: 1000;
+}
+
+.ProfileDropdown_button__c8wWn {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--foreground);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ProfileDropdown_button__c8wWn:hover {
+    background: var(--border);
+}
+
+.ProfileDropdown_dropdown__w4CBE {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 0.5rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 0.5rem;
+    min-width: 200px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    animation: ProfileDropdown_fadeIn__eGnED 0.2s ease;
+}
+
+@keyframes ProfileDropdown_fadeIn__eGnED {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ProfileDropdown_item__Dfxjh {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    color: var(--foreground);
+    text-decoration: none;
+    border-radius: var(--radius-sm);
+    transition: background 0.2s ease;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+.ProfileDropdown_item__Dfxjh:hover {
+    background: var(--border);
+}
+
+.ProfileDropdown_divider__9fgN9 {
+    height: 1px;
+    background: var(--border);
+    margin: 0.5rem 0;
+}
+/*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[11].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"app/layout.js","import":"Inter","arguments":[{"subsets":["latin"]}],"variableName":"inter"} ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************/
+/* cyrillic-ext */
+@font-face {
+  font-family: '__Inter_f367f3';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/media/ba9851c3c22cd980-s.woff2) format('woff2');
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+/* cyrillic */
+@font-face {
+  font-family: '__Inter_f367f3';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/media/21350d82a1f187e9-s.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+/* greek-ext */
+@font-face {
+  font-family: '__Inter_f367f3';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/media/c5fe6dc8356a8c31-s.woff2) format('woff2');
+  unicode-range: U+1F00-1FFF;
+}
+/* greek */
+@font-face {
+  font-family: '__Inter_f367f3';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/media/19cfc7226ec3afaa-s.woff2) format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+/* vietnamese */
+@font-face {
+  font-family: '__Inter_f367f3';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/media/df0a9ae256c0569c-s.woff2) format('woff2');
+  unicode-range: U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309, U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+/* latin-ext */
+@font-face {
+  font-family: '__Inter_f367f3';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/media/8e9860b6e62d6359-s.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: '__Inter_f367f3';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url(/_next/static/media/e4af272ccee01ff0-s.p.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}@font-face {font-family: '__Inter_Fallback_f367f3';src: local("Arial");ascent-override: 90.20%;descent-override: 22.48%;line-gap-override: 0.00%;size-adjust: 107.40%
+}.__className_f367f3 {font-family: '__Inter_f367f3', '__Inter_Fallback_f367f3';font-style: normal
+}
+
