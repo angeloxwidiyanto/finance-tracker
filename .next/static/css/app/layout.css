@@ -442,6 +442,123 @@ a {
         opacity: 1;
     }
 }
+/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/ProfileDropdown.module.css ***!
+  \*********************************************************************************************************************************************************************************************************************************************************************************/
+.ProfileDropdown_container___6aUx {
+    position: relative;
+    z-index: 1000;
+}
+
+.ProfileDropdown_button__c8wWn {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--foreground);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.ProfileDropdown_button__c8wWn:hover {
+    background: var(--border);
+}
+
+.ProfileDropdown_dropdown__w4CBE {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    margin-top: 0.5rem;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 0.5rem;
+    min-width: 200px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    animation: ProfileDropdown_fadeIn__eGnED 0.2s ease;
+}
+
+@keyframes ProfileDropdown_fadeIn__eGnED {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ProfileDropdown_item__Dfxjh {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 0.75rem 1rem;
+    color: var(--foreground);
+    text-decoration: none;
+    border-radius: var(--radius-sm);
+    transition: background 0.2s ease;
+    cursor: pointer;
+    background: none;
+    border: none;
+    font-size: 0.9rem;
+    text-align: left;
+}
+
+.ProfileDropdown_item__Dfxjh:hover {
+    background: var(--border);
+}
+
+.ProfileDropdown_divider__9fgN9 {
+    height: 1px;
+    background: var(--border);
+    margin: 0.5rem 0;
+}
+/*!************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/Header.module.css ***!
+  \************************************************************************************************************************************************************************************************************************************************************************/
+.Header_header__KwdYD {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 70px;
+    background: rgba(10, 10, 10, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    z-index: 100;
+    display: flex;
+    align-items: center;
+}
+
+.Header_container__vrI8C {
+    width: 100%;
+    max-width: 600px;
+    /* Match the main container max-width */
+    margin: 0 auto;
+    padding: 0 var(--spacing-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Header_title__QYI_x {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--foreground);
+    margin: 0;
+}
+
+.Header_profileWrapper__uEJ86 {
+    display: flex;
+    align-items: center;
+}
 /*!****************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/Navigation.module.css ***!
   \****************************************************************************************************************************************************************************************************************************************************************************/
@@ -546,85 +663,6 @@ a {
         opacity: 1;
         transform: translateY(0);
     }
-}
-/*!*********************************************************************************************************************************************************************************************************************************************************************************!*\
-  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/ProfileDropdown.module.css ***!
-  \*********************************************************************************************************************************************************************************************************************************************************************************/
-.ProfileDropdown_container___6aUx {
-    position: fixed;
-    top: 1rem;
-    right: 1rem;
-    z-index: 1000;
-}
-
-.ProfileDropdown_button__c8wWn {
-    background: var(--card);
-    border: 1px solid var(--border);
-    color: var(--foreground);
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: pointer;
-    transition: all 0.2s ease;
-}
-
-.ProfileDropdown_button__c8wWn:hover {
-    background: var(--border);
-}
-
-.ProfileDropdown_dropdown__w4CBE {
-    position: absolute;
-    top: 100%;
-    right: 0;
-    margin-top: 0.5rem;
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-md);
-    padding: 0.5rem;
-    min-width: 200px;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-    animation: ProfileDropdown_fadeIn__eGnED 0.2s ease;
-}
-
-@keyframes ProfileDropdown_fadeIn__eGnED {
-    from {
-        opacity: 0;
-        transform: translateY(-10px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-
-.ProfileDropdown_item__Dfxjh {
-    display: flex;
-    align-items: center;
-    width: 100%;
-    padding: 0.75rem 1rem;
-    color: var(--foreground);
-    text-decoration: none;
-    border-radius: var(--radius-sm);
-    transition: background 0.2s ease;
-    cursor: pointer;
-    background: none;
-    border: none;
-    font-size: 0.9rem;
-    text-align: left;
-}
-
-.ProfileDropdown_item__Dfxjh:hover {
-    background: var(--border);
-}
-
-.ProfileDropdown_divider__9fgN9 {
-    height: 1px;
-    background: var(--border);
-    margin: 0.5rem 0;
 }
 /*!***************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************************!*\
   !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[2].use[1]!./node_modules/next/dist/build/webpack/loaders/next-font-loader/index.js??ruleSet[1].rules[11].oneOf[2].use[2]!./node_modules/next/font/google/target.css?{"path":"app/layout.js","import":"Inter","arguments":[{"subsets":["latin"]}],"variableName":"inter"} ***!

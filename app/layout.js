@@ -2,7 +2,7 @@ import './globals.css'
 import { FinanceProvider } from '@/lib/financeContext'
 import Navigation from '@/components/Navigation'
 import GlobalAddTransaction from '@/components/GlobalAddTransaction'
-import ProfileDropdown from '@/components/ProfileDropdown'
+import Header from '@/components/Header'
 import { Inter } from 'next/font/google'
 
 const inter = Inter({ subsets: ['latin'] })
@@ -33,8 +33,8 @@ export default function RootLayout({ children }) {
         <html lang="en">
             <body className={inter.className}>
                 <FinanceProvider>
-                    <ProfileDropdown />
-                    <div style={{ paddingBottom: '80px' }}>
+                    <Header />
+                    <div style={{ paddingTop: '80px', paddingBottom: '80px' }}>
                         {children}
                     </div>
                     <GlobalAddTransaction />
