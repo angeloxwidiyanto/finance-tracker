@@ -1,0 +1,259 @@
+/*!**************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/AuthForm.module.css ***!
+  \**************************************************************************************************************************************************************************************************************************************************************************/
+.AuthForm_subtitle__lOLLN {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.6);
+    margin: 0;
+}
+
+[data-theme='light'] .AuthForm_subtitle__lOLLN {
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.AuthForm_tabContainer__kE9TK {
+    display: flex;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 4px;
+    border-radius: 12px;
+}
+
+[data-theme='light'] .AuthForm_tabContainer__kE9TK {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+.AuthForm_tabButton__V_T9U {
+    flex: 1 1;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    background: transparent;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+[data-theme='light'] .AuthForm_tabButton__V_T9U {
+    color: rgba(0, 0, 0, 0.6);
+}
+
+.AuthForm_tabButton__V_T9U.AuthForm_active__Laebn {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: #ffffff;
+    transform: scale(1.02);
+}
+
+.AuthForm_formField__mScH_ {
+    margin-bottom: 1rem;
+}
+
+.AuthForm_label__5dixF {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--foreground);
+    margin-bottom: 0.5rem;
+}
+
+.AuthForm_input__XHYg6 {
+    width: 100%;
+    padding: 0.875rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--foreground);
+    font-size: 14px;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+[data-theme='light'] .AuthForm_input__XHYg6 {
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    background: rgba(0, 0, 0, 0.03);
+}
+
+.AuthForm_input__XHYg6:focus {
+    border-color: #3b82f6;
+    background: rgba(59, 130, 246, 0.1);
+}
+
+.AuthForm_input__XHYg6::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+[data-theme='light'] .AuthForm_input__XHYg6::placeholder {
+    color: rgba(0, 0, 0, 0.4);
+}
+
+.AuthForm_errorMessage__v35DO {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    border-radius: 8px;
+    color: #f87171;
+    font-size: 13px;
+    text-align: center;
+    animation: AuthForm_fadeIn__VSUyU 0.3s ease;
+}
+
+[data-theme='light'] .AuthForm_errorMessage__v35DO {
+    background: rgba(239, 68, 68, 0.1);
+    border: 1px solid rgba(239, 68, 68, 0.4);
+    color: #dc2626;
+}
+
+.AuthForm_successMessage__6dAk8 {
+    margin-top: 1rem;
+    padding: 0.75rem;
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.3);
+    border-radius: 8px;
+    color: #4ade80;
+    font-size: 13px;
+    text-align: center;
+    animation: AuthForm_fadeIn__VSUyU 0.3s ease;
+}
+
+[data-theme='light'] .AuthForm_successMessage__6dAk8 {
+    background: rgba(34, 197, 94, 0.1);
+    border: 1px solid rgba(34, 197, 94, 0.4);
+    color: #16a34a;
+}
+
+.AuthForm_submitButton___GsJq {
+    width: 100%;
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.AuthForm_submitButton___GsJq:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(59, 130, 246, 0.3);
+}
+
+.AuthForm_submitButton___GsJq:disabled {
+    background: linear-gradient(135deg, #6b7280 0%, #4b5563 100%);
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+@keyframes AuthForm_fadeIn__VSUyU {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+/*!***************************************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/next/dist/build/webpack/loaders/css-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[2]!./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js??ruleSet[1].rules[11].oneOf[7].use[3]!./components/AuthModal.module.css ***!
+  \***************************************************************************************************************************************************************************************************************************************************************************/
+.AuthModal_backdrop__Jzhkj {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    padding: 1rem;
+    animation: AuthModal_fadeIn__T7kSe 0.3s ease-out;
+}
+
+.AuthModal_modal__7V_Ny {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    background: linear-gradient(135deg, rgba(23, 23, 23, 0.95) 0%, rgba(30, 30, 30, 0.95) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+    animation: AuthModal_slideUp___I69s 0.3s ease-out;
+}
+
+[data-theme='light'] .AuthModal_modal__7V_Ny {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(250, 250, 250, 0.95) 100%);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.AuthModal_closeButton__NU08_ {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--foreground);
+    font-size: 24px;
+    line-height: 1;
+    transition: all 0.2s ease;
+}
+
+.AuthModal_closeButton__NU08_:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+[data-theme='light'] .AuthModal_closeButton__NU08_ {
+    background: rgba(0, 0, 0, 0.05);
+}
+
+[data-theme='light'] .AuthModal_closeButton__NU08_:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+@keyframes AuthModal_fadeIn__T7kSe {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes AuthModal_slideUp___I69s {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 500px) {
+    .AuthModal_modal__7V_Ny {
+        max-width: 100%;
+        padding: 1.5rem;
+        border-radius: 20px;
+    }
+}

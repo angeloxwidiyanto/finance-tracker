@@ -1,7 +1,9 @@
 {
-  "/cards/page": "app/cards/page.js",
+  "/not-found": "app/not-found.js",
   "/settings/page": "app/settings/page.js",
-  "/wallets/page": "app/wallets/page.js",
   "/page": "app/page.js",
-  "/analysis/page": "app/analysis/page.js"
+  "/login/page": "app/login/page.js",
+  "/analysis/page": "app/analysis/page.js",
+  "/wallets/page": "app/wallets/page.js",
+  "/cards/page": "app/cards/page.js"
 }

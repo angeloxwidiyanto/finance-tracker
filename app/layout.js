@@ -18,6 +18,9 @@ export const metadata = {
         maximumScale: 1,
         userScalable: false,
     },
+    other: {
+        'mobile-web-app-capable': 'yes',
+    },
     appleWebApp: {
         capable: true,
         statusBarStyle: 'black-translucent',
