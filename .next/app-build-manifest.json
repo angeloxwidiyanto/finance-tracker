@@ -29,6 +29,12 @@
       "static/chunks/main-app.js",
       "static/css/app/analysis/page.css",
       "static/chunks/app/analysis/page.js"
+    ],
+    "/reimbursements/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/reimbursements/page.css",
+      "static/chunks/app/reimbursements/page.js"
     ]
   }
 }
