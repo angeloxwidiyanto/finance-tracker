@@ -20,7 +20,6 @@ export default function CardsPage() {
     return (
         <main className="container">
             <header className={styles.header}>
-                <h1>Credit Cards</h1>
                 <button
                     className="btn btn-primary"
                     onClick={() => setIsAdding(!isAdding)}

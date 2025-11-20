@@ -24,10 +24,6 @@ export default function WalletsPage() {
 
     return (
         <main className="container">
-            <header className={styles.header}>
-                <h1>My Wallets</h1>
-            </header>
-
             {isAdding && (
                 <form onSubmit={handleSubmit} className={styles.form}>
                     <div className={styles.formGroup}>

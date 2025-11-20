@@ -42,10 +42,6 @@ export default function Settings() {
 
     return (
         <main className="container">
-            <header className={styles.header}>
-                <h1>Settings</h1>
-            </header>
-
             <div className={styles.section}>
                 <h2>Currency</h2>
                 <div className={styles.currencyGrid}>

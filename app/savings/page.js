@@ -22,10 +22,6 @@ export default function SavingsPage() {
 
     return (
         <main className="container">
-            <header className={styles.header}>
-                <h1>Savings & Investment</h1>
-            </header>
-
             <div className={styles.summaryCard}>
                 <div className={styles.summaryLabel}>Total Saved</div>
                 <div className={styles.summaryAmount}>

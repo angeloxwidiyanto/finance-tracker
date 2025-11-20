@@ -39,10 +39,6 @@ export default function Reimbursements() {
 
     return (
         <main className="container">
-            <header className={styles.header}>
-                <h1>Reimbursements</h1>
-            </header>
-
             <div className={styles.categoryGrid}>
                 {reimbursementCategories.map(cat => {
                     // Calculate pending for this category

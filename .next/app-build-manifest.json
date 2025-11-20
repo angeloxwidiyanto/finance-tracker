@@ -23,6 +23,12 @@
       "static/chunks/main-app.js",
       "static/css/app/wallets/page.css",
       "static/chunks/app/wallets/page.js"
+    ],
+    "/analysis/page": [
+      "static/chunks/webpack.js",
+      "static/chunks/main-app.js",
+      "static/css/app/analysis/page.css",
+      "static/chunks/app/analysis/page.js"
     ]
   }
 }

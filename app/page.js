@@ -29,12 +29,6 @@ export default function Home() {
 
     return (
         <main className="container">
-            <header className={styles.header}>
-                <div className={styles.headerTop}>
-                    <h1>Dashboard</h1>
-                </div>
-            </header>
-
             <div className={styles.balanceCard}>
                 <div className={styles.balanceLabel}>Total Balance</div>
                 <div className={styles.balanceAmount}>
@@ -44,7 +38,6 @@ export default function Home() {
 
             <div className={styles.section}>
                 <div className={styles.sectionHeader}>
-                    <h2>My Wallets</h2>
                     <Link href="/wallets" className={styles.seeAll}>See All</Link>
                 </div>
                 <div className={styles.walletScroll}>

@@ -51,10 +51,6 @@ export default function AnalysisPage() {
 
     return (
         <main className="container">
-            <header className={styles.header}>
-                <h1>Financial Analysis</h1>
-            </header>
-
             <section className={styles.section}>
                 <h2>Spending Breakdown</h2>
                 <div className={styles.breakdownList}>

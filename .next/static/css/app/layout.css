@@ -155,6 +155,8 @@ a {
     flex-direction: column;
     gap: 1.5rem;
     padding: 0.5rem;
+    max-height: 80vh;
+    overflow-y: auto;
 }
 
 /* Type Toggle - Pill Shape */
